@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using Es.Riam.Gnoss.Util.General;
 using Es.Riam.Gnoss.Elementos.Notificacion;
@@ -92,13 +92,13 @@ namespace Es.Riam.Gnoss.Win.ServicioEnviosMasivos
 
         #endregion
 
-        #region M�todos
+        #region Métodos
 
-        #region P�blicos
+        #region Públicos
 
         /// <summary>
         /// Realiza el envio de las notificaciones pendientes de enviar 
-        /// y escribe en el log una entrada indicando el resultado de la operaci�n
+        /// y escribe en el log una entrada indicando el resultado de la operación
         /// </summary>
         public override void RealizarMantenimiento(EntityContext entityContext, EntityContextBASE entityContextBASE, UtilidadesVirtuoso utilidadesVirtuoso, LoggingService loggingService, RedisCacheWrapper redisCacheWrapper, GnossCache gnossCache, IServicesUtilVirtuosoAndReplication servicesUtilVirtuosoAndReplication)
         {
